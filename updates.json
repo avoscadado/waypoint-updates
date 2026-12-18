@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "waypoint@avoscadado": {
+      "updates": [
+        {
+          "version": "0.3.0",
+          "update_link": "https://raw.githubusercontent.com/avoscadado/waypoint-updates/main/waypoint-0.3.0.xpi",
+          "update_hash": "sha256:5ff5f49d5430b16a974bb7c3ec8a846b61ae23cc9f97bf5b485f97de2dad5fa9"
+        }
+      ]
+    }
+  }
+}
