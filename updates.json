@@ -6,6 +6,11 @@
           "version": "0.3.0",
           "update_link": "https://raw.githubusercontent.com/avoscadado/waypoint-updates/main/waypoint-0.3.0.xpi",
           "update_hash": "sha256:5ff5f49d5430b16a974bb7c3ec8a846b61ae23cc9f97bf5b485f97de2dad5fa9"
+        },
+        {
+          "version": "0.5.0",
+          "update_link": "https://raw.githubusercontent.com/avoscadado/waypoint-updates/main/waypoint-0.5.0.xpi",
+          "update_hash": "sha256:c2b19ecc99e250ed5e59f048676e9c9a1df6b9e39f0835cbd0dfc25b61a3af09"
         }
       ]
     }
